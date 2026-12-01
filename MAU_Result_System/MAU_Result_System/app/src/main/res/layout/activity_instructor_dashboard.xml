@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btnBackInstructor"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:text="← Back"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#546E7A"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Instructor Dashboard"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Department & Course -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Department &amp; Course"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="6dp" />
+
+        <Spinner
+            android:id="@+id/spInstructorYear"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@android:drawable/btn_dropdown"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etDeptName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Department Name"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etCourseName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Course Name"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnSaveDeptCourse"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Save Department &amp; Course"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#00897B"
+            android:layout_marginBottom="18dp" />
+
+        <!-- Student Result & Auto Grade/GPA Calculator -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student Result, Grade &amp; GPA Calculator"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etResultRecordId"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Result ID (for Update or Delete)"
+            android:inputType="number"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etResStudentName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Student Name"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etResStudentId"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Student ID"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etQuiz"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Quiz (e.g. 10)"
+            android:inputType="numberDecimal"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etAssignment"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Assignment (e.g. 15)"
+            android:inputType="numberDecimal"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etMid"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Mid Exam (e.g. 25)"
+            android:inputType="numberDecimal"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etFinal"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Final Exam (e.g. 50)"
+            android:inputType="numberDecimal"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnCalculateGradeGpa"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Calculate Grade &amp; GPA"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6A1B9A"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etGpa"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Calculated GPA (e.g. 4.00)"
+            android:inputType="numberDecimal"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etGrade"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Calculated Grade (e.g. A+)"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="10dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <Button
+                android:id="@+id/btnInsertResult"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Insert"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#1E88E5"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/btnUpdateResult"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Update"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#FB8C00"
+                android:layout_marginStart="6dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="18dp">
+
+            <Button
+                android:id="@+id/btnDeleteResult"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Delete"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#D32F2F"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/btnViewResults"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="View"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#00897B"
+                android:layout_marginStart="6dp" />
+        </LinearLayout>
+
+        <!-- Recorded Results View -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recorded Students &amp; Results"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvSavedResultsList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No student results recorded yet."
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:textColor="#111111"
+            android:layout_marginBottom="18dp" />
+
+        <!-- Student Comments View -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student Comments (Name, ID &amp; Comment)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvCommentsList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No student comments yet."
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:textColor="#111111"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <EditText
+                android:id="@+id/etDeleteCommentId"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:hint="Comment ID to Delete"
+                android:inputType="number"
+                android:padding="10dp"
+                android:background="@android:drawable/edit_text"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/btnDeleteComment"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="Delete"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#D32F2F" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

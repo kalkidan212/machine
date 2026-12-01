@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btnBackAdmin"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:text="← Back"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#546E7A"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Admin Dashboard"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Admin Password Update -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Update Admin Credentials"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etAdminName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Admin Username"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etNewAdminPassword"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="New Admin Password"
+            android:inputType="textPassword"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnSaveAdminCreds"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Update Admin"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1E88E5"
+            android:layout_marginBottom="18dp" />
+
+        <!-- Instructor CRUD -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Manage Instructors (Insert / Update / Delete / View)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etInstructorRowId"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Instructor Record ID (for Update or Delete)"
+            android:inputType="number"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etInstructorName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Instructor Full Name"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etInstructorId"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Instructor ID (Login Username)"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etInstructorPassword"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Instructor Password"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="10dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <Button
+                android:id="@+id/btnInsertInstructor"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Insert"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#00897B"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/btnUpdateInstructor"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Update"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#FB8C00"
+                android:layout_marginStart="6dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="18dp">
+
+            <Button
+                android:id="@+id/btnDeleteInstructor"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Delete"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#D32F2F"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/btnViewInstructors"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="View"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#1A237E"
+                android:layout_marginStart="6dp" />
+        </LinearLayout>
+
+        <!-- Registered Instructors View -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Registered Instructors List"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvInstructorsList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tap View to see registered instructors."
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:textColor="#111111" />
+
+    </LinearLayout>
+</ScrollView>
